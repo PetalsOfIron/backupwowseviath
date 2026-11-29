@@ -38,3 +38,5 @@
 - [Never alter originals](never-alter-originals.md) — her artwork stays as drawn; vector stays vector; showcases watermarked originals; do only what is asked
 - [Check price before posting](check-price-before-posting.md) — X posts must use the price shown on the live listing (Etsy shows 12.10 EUR incl. VAT for 10 EUR items)
 - [Watermark style](watermark-style-all-shops.md) — PREVIEW tiles + PetalsOfIron in all 4 corners on every showcase/post image, all shops
+- [Job search radius Jugla](job-search-jugla-radius.md) — only ~20 min from Jugla, design jobs, old list wiped 2026-11-28, new report 11-28
+- [No tools in git, text only](no-tools-in-git-and-text-only.md) — scratch outside git; she posts/edits listings and jobs, I only write text; Ko-fi pass stopped
