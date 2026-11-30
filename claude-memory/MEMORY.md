@@ -41,3 +41,5 @@
 - [Job search radius Jugla](job-search-jugla-radius.md) — only ~20 min from Jugla, design jobs, old list wiped 2026-11-28, new report 11-28
 - [No tools in git, text only](no-tools-in-git-and-text-only.md) — scratch outside git; she posts/edits listings and jobs, I only write text; Ko-fi pass stopped
 - [Originals, black box for personal info](originals-black-box-personal-info.md) — portfolio documents stay original; black-box only location / personal ID
+- [Prompt to VRM app](prompt-to-vrm-app.md) — new-app idea: prompt → Animagine XL 4 → rigged VRM; VRoid uses UniVRM (MIT), reuse seviathstudio-rs vrm engine
+- [ComfyUI 3D setup](comfyui-3d-setup.md) — her Comfy at :8188, TRELLIS.2 free image to 3D (not Hunyuan3D: EU), rigging nodes broken, reference character pictures
